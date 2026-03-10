@@ -1,0 +1,32 @@
+{
+  "orderType": "firewall-opening",
+  "schemaVersion": "1.0",
+  "status": "pending",
+  "submittedBy": "",
+  "submittedVia": "backstage-idp",
+  "application": {
+    "name": "mreqps",
+    "teamName": "ldfpasef",
+    "environment": "dev",
+    "contact": "my@mail.com"
+  },
+  "firewallRule": {
+    "ruleType": "application",
+    "direction": "outbound",
+    "protocol": "TCP",
+    "source": {
+      "address": "10.20.30.40"
+    },
+    "destination": {
+      "address": "google.com",
+      "ports": "1234"
+    },
+    "description": "my rule",
+    "temporary": false,
+    "expiryDate": "N/A"
+  },
+  "justification": {
+    "businessJustification": "gief fw",
+    "changeTicket": "N/A"
+  }
+}
