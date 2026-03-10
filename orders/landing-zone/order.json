@@ -1,0 +1,32 @@
+{
+  "orderType": "landing-zone",
+  "schemaVersion": "1.0",
+  "status": "pending",
+  "submittedBy": "",
+  "submittedVia": "backstage-idp",
+  "team": {
+    "name": "i needz landingzones",
+    "applicationName": "My applictaion",
+    "businessUnit": "1jfl21kd",
+    "costCenter": "sdlkgjf12j3f",
+    "contacts": {
+      "primary": "olof@spango.se",
+      "technical": "kallekulig@spano.com"
+    }
+  },
+  "landingZone": {
+    "subscriptionName": "dev-my-subsz-plx",
+    "environment": "dev",
+    "primaryRegion": "westeurope",
+    "secondaryRegion": "none",
+    "network": {
+      "vnetCidr": "platform-assigned",
+      "enableDdosProtection": false
+    }
+  },
+  "justification": {
+    "purpose": "more cloud",
+    "changeTicket": "N/A",
+    "additionalNotes": ""
+  }
+}
