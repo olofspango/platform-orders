@@ -1,0 +1,20 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: fw-dev-mreqps
+  title: "FW: mreqps (dev)"
+  description: my rule
+  annotations:
+    platform-idp/order-type: firewall-opening
+    platform-idp/submitted-by: 
+    platform-idp/source: 10.20.30.40
+    platform-idp/destination: "google.com:1234"
+    platform-idp/protocol: TCP
+  tags:
+    - firewall-opening
+    - azure
+    - dev
+spec:
+  type: firewall-opening
+  owner: user:
+  system: azure-platform
