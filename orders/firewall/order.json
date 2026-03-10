@@ -1,0 +1,32 @@
+{
+  "orderType": "firewall-opening",
+  "schemaVersion": "1.0",
+  "status": "pending",
+  "submittedBy": "",
+  "submittedVia": "backstage-idp",
+  "application": {
+    "name": "My applictaion",
+    "teamName": "team saga",
+    "environment": "staging",
+    "contact": "olof@spango.se"
+  },
+  "firewallRule": {
+    "ruleType": "network",
+    "direction": "inbound",
+    "protocol": "TCP",
+    "source": {
+      "address": "10.20.30.40"
+    },
+    "destination": {
+      "address": "10.20.0.1",
+      "ports": "1234"
+    },
+    "description": " asdf ywtreaefik",
+    "temporary": false,
+    "expiryDate": "N/A"
+  },
+  "justification": {
+    "businessJustification": "traefikz plx",
+    "changeTicket": "g23fg1"
+  }
+}
