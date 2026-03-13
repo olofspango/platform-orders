@@ -1,0 +1,28 @@
+{
+  "orderType": "github-repo",
+  "schemaVersion": "1.0",
+  "status": "pending",
+  "submittedBy": "",
+  "submittedVia": "backstage-idp",
+  "repository": {
+    "name": "test-repo",
+    "description": "test repo",
+    "visibility": "private",
+    "topics": ""
+  },
+  "team": {
+    "name": "my team",
+    "contact": "ollff@spnag.com"
+  },
+  "settings": {
+    "defaultBranch": "main",
+    "enableBranchProtection": true,
+    "requiredReviewers": 1,
+    "enableActions": true,
+    "template": "none"
+  },
+  "justification": {
+    "businessJustification": "need repo",
+    "changeTicket": "N/A"
+  }
+}
