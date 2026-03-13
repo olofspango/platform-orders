@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Resource
+metadata:
+  name: repo-test-repo
+  title: "Repo: test-repo"
+  description: test repo
+  annotations:
+    platform-idp/order-type: github-repo
+    platform-idp/submitted-by: 
+    platform-idp/visibility: private
+    platform-idp/team: my team
+  tags:
+    - github-repo
+    - private
+spec:
+  type: github-repository
+  owner: user:
+  system: github-platform
